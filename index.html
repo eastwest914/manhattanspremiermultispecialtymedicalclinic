@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manhattan Specialty Care | Multi-Specialty Medical Clinic NYC</title>
+    <meta name="description" content="Premier multi-specialty medical clinic in Manhattan. Expert care in Internal Medicine, Gastroenterology, Dermatology, Gynecology & more. Call 212-389-1338.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #FAF7F2;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(0, 102, 153, 0.15);
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+            border-bottom: 2px solid #006699;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            height: 60px;
+            width: auto;
+        }
+
+        .brand-name {
+            color: #006699;
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-phone {
+            background: linear-gradient(135deg, #006699 0%, #004d73 100%);
+            color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(0, 102, 153, 0.4);
+        }
+
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(0, 102, 153, 0.6);
+        }
+
+        .btn-website {
+            background: transparent;
+            color: #006699;
+            border: 2px solid #006699;
+        }
+
+        .btn-website:hover {
+            background: #006699;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #006699 0%, #004d73 50%, #003d5c 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #FFFFFF;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #E0E0E0;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FFFFFF 0%, #E0E0E0 100%);
+            color: #006699;
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(255, 255, 255, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #FFFFFF;
+            border: 2px solid #FFFFFF;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: #006699;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #004d73;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .about-text a:hover {
+            color: #004d73;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 102, 153, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 102, 153, 0.3);
+        }
+
+        /* Feature Image Section */
+        .feature-image-section {
+            padding: 0;
+            margin: 4rem 0;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 102, 153, 0.2);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FAF7F2 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.1);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(0, 102, 153, 0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(0, 102, 153, 0.2);
+            border-color: #006699;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #006699;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .service-card a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card a:hover {
+            color: #004d73;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-top: 3rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.1);
+            border-left: 4px solid #006699;
+            transition: all 0.3s ease;
+        }
+
+        .blog-article:hover {
+            box-shadow: 0 12px 35px rgba(0, 102, 153, 0.2);
+            transform: translateX(5px);
+        }
+
+        .blog-article h3 {
+            font-size: 1.8rem;
+            color: #006699;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .blog-article p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .blog-article a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .blog-article a:hover {
+            color: #004d73;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 102, 153, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 6px 25px rgba(0, 102, 153, 0.15);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #006699 0%, #004d73 100%);
+            color: #FFFFFF;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #004d73 0%, #006699 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #FFFFFF;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .location-content {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.2);
+            height: 500px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2C2C2C 100%);
+            color: #FAF7F2;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(0, 102, 153, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 102, 153, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-section {
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .footer-section h3 {
+            color: #6DB3D8;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #FAF7F2;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            transition: all 0.3s ease;
+            margin: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            color: #6DB3D8;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(109, 179, 216, 0.3);
+            color: #6DB3D8;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content,
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="https://www.manhattanspecialtycare.com/wp-content/themes/SpecialityCare/assets/images/logo.svg" alt="Manhattan Specialty Care Logo" class="logo">
+                <div class="brand-name">Manhattan Specialty Care</div>
+            </div>
+
+            <div class="header-buttons">
+                <a href="tel:212-389-1338" class="btn-header btn-phone">Call: 212-389-1338</a>
+                <a href="https://www.manhattanspecialtycare.com/" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Manhattan's Premier <strong>Multi-Specialty Medical Clinic</strong></h1>
+            <p class="hero-subheading">Comprehensive Healthcare Services | Internal Medicine | Gastroenterology | Dermatology | Gynecology & More</p>
+            <div class="hero-cta">
+                <a href="tel:212-389-1338" class="btn-hero btn-primary">Schedule Your Appointment</a>
+                <a href="#services" class="btn-hero btn-secondary">Explore Our Specialties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate-on-scroll">
+        <h2 class="section-title">Excellence in Multi-Specialty Healthcare</h2>
+        <p class="section-subtitle">Your Trusted Medical Partner in the Heart of Manhattan</p>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Welcome to <a href="https://www.manhattanspecialtycare.com/" target="_blank"><strong>Manhattan Specialty Care</strong></a>, New York's premier destination for comprehensive medical services. Located in the prestigious Upper East Side at <a href="https://www.google.com/maps?cid=3181325292037532774" target="_blank"><strong>983 Park Ave Suite 1D13</strong></a>, we bring together expert physicians across multiple specialties under one roof.</p>
+                <p>Our state-of-the-art medical facility provides exceptional care in Internal Medicine, Gastroenterology, Dermatology, Gynecology, Ophthalmology, Otolaryngology, Podiatry, and Primary Care. Whether you need routine preventive care or specialized treatment, our board-certified physicians deliver personalized healthcare tailored to your unique needs.</p>
+                <p>We understand that your time is valuable. That's why we offer extended hours <strong>Monday through Thursday from 7:30 AM to 7:00 PM and Friday from 7:30 AM to 5:00 PM</strong>, making it convenient to schedule appointments that fit your busy lifestyle. Our integrated approach ensures seamless coordination between specialists for comprehensive, patient-centered care.</p>
+                <p>At Manhattan Specialty Care, we combine cutting-edge medical technology with compassionate, personalized attention. Our team of experienced healthcare professionals is dedicated to helping you achieve optimal health and wellness through evidence-based medicine and preventive care strategies.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop" alt="Modern medical clinic Manhattan" class="about-image">
+                <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=400&fit=crop" alt="Medical specialists consultation" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate-on-scroll">
+        <h2 class="section-title">Comprehensive Medical Specialties</h2>
+        <p class="section-subtitle">Expert Care Across Multiple Medical Disciplines</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Internal Medicine</h3>
+                <p>Our internal medicine physicians provide comprehensive adult healthcare, managing chronic conditions like diabetes, hypertension, and heart disease. We focus on preventive care, health screenings, and coordinating your overall medical care to help you maintain optimal health throughout your life.</p>
+            </div>
+            <div class="service-card">
+                <h3>Gastroenterology</h3>
+                <p>Expert diagnosis and treatment of digestive system disorders including acid reflux, IBS, Crohn's disease, ulcerative colitis, and liver conditions. We offer advanced diagnostic procedures including colonoscopy and endoscopy in a comfortable, state-of-the-art setting.</p>
+            </div>
+            <div class="service-card">
+                <h3>Dermatology</h3>
+                <p>Comprehensive skin care services including acne treatment, skin cancer screenings, mole removal, eczema and psoriasis management, cosmetic procedures, and treatment for all dermatological conditions. Our dermatologists combine medical expertise with aesthetic sensibility.</p>
+            </div>
+            <div class="service-card">
+                <h3>Gynecology</h3>
+                <p>Complete women's healthcare including annual exams, Pap smears, contraception counseling, menopause management, and treatment of gynecological conditions. Our compassionate gynecologists provide personalized care in a comfortable, private environment.</p>
+            </div>
+            <div class="service-card">
+                <h3>Ophthalmology</h3>
+                <p>Comprehensive eye care services including comprehensive eye exams, cataract evaluation and surgery, glaucoma management, diabetic eye care, and treatment of all eye conditions. Our ophthalmologists use advanced technology to preserve and improve your vision.</p>
+            </div>
+            <div class="service-card">
+                <h3>Otolaryngology (ENT)</h3>
+                <p>Expert treatment of ear, nose, and throat conditions including sinus problems, hearing loss, tonsillitis, sleep apnea, voice disorders, and allergies. Our ENT specialists provide both medical and surgical solutions for comprehensive care.</p>
+            </div>
+            <div class="service-card">
+                <h3>Podiatry</h3>
+                <p>Complete foot and ankle care including treatment of bunions, heel pain, ingrown toenails, diabetic foot care, sports injuries, and custom orthotics. Our podiatrists help keep you active and pain-free with expert diagnosis and treatment.</p>
+            </div>
+            <div class="service-card">
+                <h3>Primary Care</h3>
+                <p>Your medical home for routine checkups, vaccinations, health screenings, chronic disease management, and acute illness treatment. Our primary care physicians coordinate your healthcare needs and serve as your advocate in the medical system.</p>
+            </div>
+            <div class="service-card">
+                <h3>Colorectal Surgery</h3>
+                <p>Specialized surgical care for conditions affecting the colon, rectum, and anus including hemorrhoids, colorectal cancer, inflammatory bowel disease, and diverticulitis. Our surgeons use minimally invasive techniques when possible for faster recovery.</p>
+            </div>
+            <div class="service-card">
+                <h3>Optometry</h3>
+                <p>Comprehensive vision care including eye exams, prescription eyeglasses and contact lenses, vision therapy, and management of eye diseases. Our optometrists ensure optimal vision health for patients of all ages.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Image Section -->
+    <section class="feature-image-section">
+        <img src="https://www.manhattanspecialtycare.com/wp-content/uploads/2022/06/home-doctors.jpg" alt="Manhattan Specialty Care medical team" class="feature-image">
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="animate-on-scroll">
+        <h2 class="section-title">Why Choose Manhattan Specialty Care</h2>
+        <p class="section-subtitle">Integrated Healthcare Excellence in the Heart of Manhattan</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Multiple Specialties, One Location</h3>
+                <p>Experience the convenience of having multiple medical specialists in one location. No need to travel across the city for different appointments. Our integrated approach ensures seamless communication between specialists, resulting in coordinated, comprehensive care tailored to your unique health needs.</p>
+            </div>
+            <div class="service-card">
+                <h3>Board-Certified Physicians</h3>
+                <p>Our team consists exclusively of board-certified physicians with extensive training and experience in their respective specialties. They stay current with the latest medical advances through continuing education, ensuring you receive evidence-based, cutting-edge treatment options.</p>
+            </div>
+            <div class="service-card">
+                <h3>Extended Hours for Your Convenience</h3>
+                <p>We understand the demands of Manhattan life. Our extended weekday hours—<strong>Monday-Thursday until 7:00 PM and Friday until 5:00 PM</strong>—make it easy to schedule appointments before or after work without disrupting your day.</p>
+            </div>
+            <div class="service-card">
+                <h3>State-of-the-Art Facility</h3>
+                <p>Our modern medical center features the latest diagnostic and treatment technology, ensuring accurate diagnoses and effective treatments. From advanced imaging to minimally invasive procedures, we invest in technology that improves patient outcomes and comfort.</p>
+            </div>
+            <div class="service-card">
+                <h3>Prime Upper East Side Location</h3>
+                <p>Conveniently located at <a href="https://www.google.com/maps?cid=3181325292037532774" target="_blank"><strong>983 Park Avenue Suite 1D13</strong></a>, our clinic is easily accessible by public transportation and offers a prestigious, comfortable setting for your medical care.</p>
+            </div>
+            <div class="service-card">
+                <h3>Patient-Centered Approach</h3>
+                <p>We treat you as a partner in your healthcare journey. Our physicians take time to listen to your concerns, explain treatment options clearly, and involve you in decisions about your care. Your comfort, privacy, and satisfaction are our top priorities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conditions We Treat Section -->
+    <section id="conditions" class="animate-on-scroll">
+        <h2 class="section-title">Conditions We Treat</h2>
+        <p class="section-subtitle">Expert Medical Care for a Wide Range of Health Concerns</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Chronic Disease Management</h3>
+                <p>Our internal medicine specialists provide comprehensive management of chronic conditions including diabetes, hypertension, high cholesterol, heart disease, asthma, and COPD. We develop personalized treatment plans that combine medication management, lifestyle modifications, and regular monitoring to help you live your healthiest life.</p>
+                <p>Through regular checkups and proactive care, we help prevent complications and improve quality of life. Our coordinated approach ensures all your healthcare providers work together toward your wellness goals.</p>
+            </div>
+            <div class="service-card">
+                <h3>Digestive Health Issues</h3>
+                <p>Our gastroenterology team treats a full range of digestive conditions including acid reflux and GERD, irritable bowel syndrome (IBS), inflammatory bowel disease (Crohn's and colitis), celiac disease, liver disease, gallbladder problems, and colorectal cancer screening. We use advanced diagnostic tools to identify issues early and provide effective treatment.</p>
+                <p>From lifestyle recommendations to medical management and surgical interventions, we offer comprehensive solutions for digestive health. Our goal is to help you achieve and maintain optimal gastrointestinal function.</p>
+            </div>
+            <div class="service-card">
+                <h3>Skin Conditions & Cosmetic Concerns</h3>
+                <p>Our dermatologists diagnose and treat all skin, hair, and nail conditions including acne, eczema, psoriasis, rosacea, skin cancer, warts, fungal infections, and hair loss. We also offer cosmetic treatments including Botox, fillers, chemical peels, and laser therapy for a more youthful appearance.</p>
+                <p>Early detection through regular skin cancer screenings can be life-saving. Our dermatologists use dermoscopy and other advanced techniques to identify suspicious lesions and provide timely treatment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials Section -->
+    <section id="testimonials" class="animate-on-scroll" style="background: linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 100%); padding: 5rem 2rem;">
+        <h2 class="section-title">What Our Patients Say</h2>
+        <p class="section-subtitle">Real Stories from Real Patients</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"Manhattan Specialty Care has been a game-changer for my family's healthcare. Having my primary care doctor, my wife's gynecologist, and specialists all in one location saves us so much time. The doctors are thorough, caring, and truly listen to our concerns."</p>
+                <p style="font-weight: 600; color: #006699;">- James R., Upper East Side</p>
+            </div>
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"After struggling with digestive issues for years, I finally found answers at Manhattan Specialty Care. Dr. performed a thorough evaluation and developed a treatment plan that has dramatically improved my quality of life. I'm so grateful for their expertise and compassionate care."</p>
+                <p style="font-weight: 600; color: #006699;">- Sarah M., Manhattan</p>
+            </div>
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"The dermatology team at Manhattan Specialty Care is exceptional. They detected a suspicious mole during my annual skin check that turned out to be early-stage melanoma. Their quick action and excellent care may have saved my life. I can't recommend them highly enough."</p>
+                <p style="font-weight: 600; color: #006699;">- Michael T., New York</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance & Payment Section -->
+    <section id="insurance" class="animate-on-scroll">
+        <h2 class="section-title">Insurance & Payment Options</h2>
+        <p class="section-subtitle">Making Quality Healthcare Accessible and Affordable</p>
+        <div class="about-content">
+            <div class="about-text">
+                <p>At <a href="https://www.manhattanspecialtycare.com/" target="_blank"><strong>Manhattan Specialty Care</strong></a>, we believe quality healthcare should be accessible to everyone. We accept most major insurance plans including Medicare, Medicaid, and commercial insurance carriers. Our experienced billing team will verify your insurance coverage and work to maximize your benefits.</p>
+                <p>We accept a wide range of insurance plans including PPO, HMO, POS, and EPO plans from major carriers. Our staff will verify your coverage before your appointment, explain your benefits and any out-of-pocket costs, and handle all insurance paperwork to make your experience as smooth as possible.</p>
+                <p>For patients without insurance or those with high deductibles, we offer competitive self-pay rates and flexible payment plans to make necessary medical care affordable. We also work with healthcare financing companies to provide additional payment options.</p>
+                <p>Don't let insurance concerns prevent you from getting the medical care you need. Call us at <strong><a href="tel:212-389-1338" style="color: #006699; text-decoration: none;">212-389-1338</a></strong> and our friendly staff will be happy to discuss your insurance coverage and payment options.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop" alt="Insurance accepted Manhattan medical clinic" class="about-image">
+                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop" alt="Flexible payment plans healthcare" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="animate-on-scroll" style="background: linear-gradient(135deg, #006699 0%, #004d73 100%); color: #FFFFFF; padding: 5rem 2rem; margin: 4rem 0;">
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 2.8rem; color: #FFFFFF; margin-bottom: 1.5rem;">Ready to Experience Exceptional Healthcare?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 2rem; line-height: 1.8;">Schedule your appointment with one of our board-certified specialists today. Our patient-centered approach ensures you receive personalized care tailored to your unique health needs.</p>
+            <p style="font-size: 1.2rem; margin-bottom: 3rem;"><strong>Monday-Thursday:</strong> 7:30 AM - 7:00 PM | <strong>Friday:</strong> 7:30 AM - 5:00 PM</p>
+            <a href="tel:212-389-1338" style="display: inline-block; padding: 1.2rem 3rem; background: linear-gradient(135deg, #FFFFFF 0%, #E0E0E0 100%); color: #006699; text-decoration: none; border-radius: 50px; font-size: 1.2rem; font-weight: 600; box-shadow: 0 6px 25px rgba(255, 255, 255, 0.3); transition: all 0.3s ease;">Call Now: 212-389-1338</a>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+        <h2 class="section-title">Health & Wellness Resources</h2>
+        <p class="section-subtitle">Expert Medical Guidance for Better Health</p>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>The Importance of Preventive Care and Regular Health Screenings</h3>
+                <p>Preventive care is the foundation of good health. Regular checkups and health screenings can detect potential problems early when they're most treatable, potentially saving lives and reducing healthcare costs. At <a href="https://www.google.com/maps?cid=3181325292037532774" target="_blank"><strong>Manhattan Specialty Care</strong></a>, we emphasize preventive medicine as a cornerstone of comprehensive healthcare.</p>
+                <p>Essential preventive services include annual physical examinations to assess overall health, blood pressure monitoring to prevent heart disease and stroke, cholesterol testing to evaluate cardiovascular risk, diabetes screening for early detection and management, cancer screenings including mammograms, colonoscopies, and skin checks, and vaccinations to prevent infectious diseases.</p>
+                <p>Many serious conditions develop silently without obvious symptoms. High blood pressure, high cholesterol, diabetes, and certain cancers often have no symptoms in their early stages. Regular screenings catch these conditions before they cause complications, allowing for early intervention and better outcomes.</p>
+                <p>Your screening schedule depends on your age, gender, family history, and personal risk factors. Our primary care physicians develop personalized screening recommendations based on current medical guidelines and your individual health profile. Don't wait until you feel sick—preventive care keeps you healthy and catches problems before they become serious.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Managing Chronic Conditions: A Team Approach to Better Health</h3>
+                <p>Living with chronic conditions like diabetes, hypertension, or heart disease requires ongoing management and coordination between multiple healthcare providers. At Manhattan Specialty Care, our integrated multi-specialty approach provides seamless coordination for comprehensive chronic disease management.</p>
+                <p>Effective chronic disease management includes regular monitoring of your condition through lab tests and examinations, medication management to control symptoms and prevent complications, lifestyle modifications including diet and exercise recommendations, and coordination between specialists when multiple conditions coexist.</p>
+                <p>Our internal medicine physicians serve as your medical home, coordinating care between specialists and ensuring all aspects of your health are addressed. When you need to see a gastroenterologist, cardiologist, or other specialist, they're right here in our facility, making coordination effortless and ensuring everyone involved in your care has access to complete information.</p>
+                <p>The key to successful chronic disease management is partnership between you and your healthcare team. We empower you with education about your condition, involve you in treatment decisions, and provide support to help you make sustainable lifestyle changes. Regular follow-ups allow us to adjust your treatment plan as needed and address new concerns promptly.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Women's Health: Comprehensive Gynecological Care Through Every Stage of Life</h3>
+                <p>Women's healthcare needs evolve throughout life, from adolescence through menopause and beyond. Our gynecology specialists at <a href="https://www.manhattanspecialtycare.com/" target="_blank"><strong>Manhattan Specialty Care</strong></a> provide compassionate, comprehensive care tailored to each stage of a woman's life.</p>
+                <p>Essential gynecological services include annual well-woman exams to monitor reproductive health, Pap smears and HPV testing for cervical cancer screening, breast exams and mammogram referrals, contraception counseling and family planning, menopause management including hormone therapy when appropriate, and treatment of gynecological conditions such as fibroids, endometriosis, and PCOS.</p>
+                <p>Many women delay gynecological care due to anxiety or embarrassment, but regular checkups are crucial for maintaining reproductive and overall health. Cervical cancer screening has dramatically reduced cervical cancer deaths, and early detection of breast abnormalities significantly improves treatment outcomes. Our compassionate gynecologists create a comfortable, private environment where you can discuss sensitive health concerns openly.</p>
+                <p>Menopause brings significant changes that affect quality of life, including hot flashes, sleep disturbances, mood changes, and increased health risks. Our gynecologists offer evidence-based treatments including hormone therapy, lifestyle recommendations, and management of menopause-related conditions. We're here to support your health and well-being through every transition.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="animate-on-scroll">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Your Healthcare Questions Answered</p>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">What specialties are available at Manhattan Specialty Care?</div>
+                <div class="faq-answer">
+                    <p>We offer comprehensive medical services across multiple specialties including Internal Medicine, Gastroenterology, Dermatology, Gynecology, Ophthalmology, Optometry, Otolaryngology (ENT), Podiatry, Primary Care, and Colorectal Surgery. All our physicians are board-certified experts in their respective fields, providing integrated, coordinated care under one roof for your convenience.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you accept my insurance?</div>
+                <div class="faq-answer">
+                    <p>We accept most major insurance plans including Medicare, Medicaid, and commercial insurance from major carriers. Our billing team will verify your coverage before your appointment and work to maximize your benefits. For specific insurance questions, please call our office at <strong><a href="tel:212-389-1338" style="color: #006699;">212-389-1338</a></strong> and we'll be happy to confirm whether we accept your insurance plan.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What are your office hours?</div>
+                <div class="faq-answer">
+                    <p>We're open <strong>Monday through Thursday from 7:30 AM to 7:00 PM</strong> and <strong>Friday from 7:30 AM to 5:00 PM</strong>. We're closed on weekends. Our extended weekday hours make it convenient to schedule appointments before or after work. Same-day and next-day appointments are often available depending on the specialty and urgency of your needs.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I schedule an appointment?</div>
+                <div class="faq-answer">
+                    <p>Scheduling an appointment is easy. Simply call our office at <strong><a href="tel:212-389-1338" style="color: #006699;">212-389-1338</a></strong> and our friendly staff will help you find a convenient time with the appropriate specialist. You can also visit our website at <strong><a href="https://www.manhattanspecialtycare.com/" style="color: #006699;">manhattanspecialtycare.com</a></strong> for more information. New patients are always welcome, and we often have same-day or next-day availability.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Where are you located and how do I get there?</div>
+                <div class="faq-answer">
+                    <p>We're conveniently located at <strong>983 Park Avenue Suite 1D13, New York, NY 10028</strong> on Manhattan's Upper East Side. We're easily accessible by subway (nearby lines include the 6 train and Q train) and bus. The area has ample street parking and nearby parking garages. Our central location makes it easy for patients throughout Manhattan and the surrounding boroughs to access our comprehensive medical services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="animate-on-scroll">
+        <h2 class="section-title">Visit Our Manhattan Medical Center</h2>
+        <p class="section-subtitle">Conveniently located on Park Avenue in the heart of Manhattan's Upper East Side, providing easy access to comprehensive multi-specialty healthcare.</p>
+        <div class="location-content">
+            <div class="map-container">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.267792887941!2d-73.95797859999999!3d40.7781265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258bda2b00001%3A0x2c26567f6adcec66!2sManhattan%20Specialty%20Care!5e0!3m2!1sen!2sus!4v1765514272586!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><strong>Manhattan Specialty Care</strong></p>
+                <p>983 Park Ave Suite 1D13</p>
+                <p>New York, NY 10028</p>
+                <p><a href="tel:212-389-1338">212-389-1338</a></p>
+                <p><a href="https://www.manhattanspecialtycare.com/" target="_blank">manhattanspecialtycare.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Specialties</h3>
+                <a href="#services">Internal Medicine</a>
+                <a href="#services">Gastroenterology</a>
+                <a href="#services">Dermatology</a>
+                <a href="#services">Gynecology</a>
+                <a href="#services">Ophthalmology</a>
+                <a href="#services">Primary Care</a>
+            </div>
+            <div class="footer-section">
+                <h3>Office Hours</h3>
+                <p>Monday - Thursday: 7:30 AM - 7:00 PM</p>
+                <p>Friday: 7:30 AM - 5:00 PM</p>
+                <p>Saturday - Sunday: Closed</p>
+                <p style="margin-top: 1rem;"><strong>Now Accepting New Patients</strong></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Manhattan Specialty Care. All Rights Reserved. | Premier Multi-Specialty Medical Clinic in Manhattan, NY</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Service Cards Stagger Animation
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
